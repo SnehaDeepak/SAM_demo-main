@@ -1,0 +1,289 @@
+/* Sidebar for tabs */
+.tabs-container {
+    position: relative;
+    left: 5;
+    width: 100%;
+    max-width: 240px;
+    height: 100vh;
+    float: left;
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+/* Logo images of sidebar tabs */
+.tabs-container img {
+    width: 40px;
+    justify-content: center;
+    margin-left: 10px;
+    margin-top: 13px;
+    float: left;
+    z-index: 2;
+}
+
+.tabs-container ul {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.tabs-container ul li {
+    position: relative;
+    display: block;
+    height: 100%;
+    line-height: 60px;
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: none;
+    color: blueviolet;
+    box-sizing: border-box;
+    transition: .4s;
+    margin-top: -11px;
+    padding: 2px;
+    user-select: none;
+    border-bottom: 1px solid #ffe8d0;
+}
+
+.tabs-container ul li:hover {
+    color: blueviolet;
+    font-size: 18px;
+    background-color: white;
+    padding-left: 30px;
+}
+
+/* Content area for tabs */
+.tab-content {
+    position: relative;
+    background: #fef2e5;
+    width: calc(100% - 240px);
+    min-height: 100vh;
+    padding: 0px;
+    float: right;
+    box-sizing: border-box;
+    z-index: 1;
+    display: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.tab-content:after {
+    content: "";
+    clear: both;
+
+}
+
+/* Hide input radio from users */
+input[name="tab"] {
+    display: none;
+}
+
+/* Show tab when input checked */
+input[name="tab"]:checked+.tab-content {
+    display: block;
+    animation: slide 0.5s forwards;
+
+}
+
+.runs_section-container {
+    margin-left: 10px;
+    /* margin-right: 10px; */
+    /* margin-bottom: 10px; */
+    padding: 20px;
+    width: calc(100% - 20px);
+    height: 87vh;
+    background-color: white;
+    border: 1px solid rgb(186, 148, 222);
+    border-radius: 10px;
+}
+
+.runs_section-child {
+    width: calc(50% - 10px);
+    float: left;
+    height: auto;
+    background-color: whitesmoke;
+    /* border: 1px solid #043160; */
+    border-radius: 10px;
+}
+
+.runs_section-child.paramlist {
+    margin-left: 20px;
+    padding-left: 10px;
+    background-color: rgb(32, 64, 98);
+    text-align: left;
+    color: white;
+    height: 100%;
+    overflow-y: auto;
+    font-size: 12pt;
+    line-height: 14pt;
+}
+
+.auto-ML-section {
+    margin-left: 10px;
+    margin-top: 10px;
+    padding: 20px;
+    width: calc(100% - 20px);
+    height: auto;
+    background-color: white;
+    border: 1px solid rgb(186, 148, 222);
+    border-radius: 10px;
+}
+
+/* .params_section {
+    display: inline-block;
+    position: relative;
+    left: 520px;
+    top: 30px;
+    width: calc(100% - 500px);
+    height: 80vh;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid rgb(186, 148, 222);
+} */
+
+.table_exp_data {
+    font-size: 10pt;
+    width: auto;
+    height: auto;
+    border-collapse: collapse;
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+.table_exp_data td,
+.table_exp_data th {
+    border: 1px solid rgb(170, 170, 170);
+    padding: 5px;
+}
+
+.table_exp_data th {
+    background-color: blueviolet;
+    color: white;
+}
+
+.table_exp_data tr {
+    text-align: center;
+    background-color: white;
+    color: blueviolet;
+}
+
+.table_exp_data tr:nth-child(even) {
+    background: rgb(240, 240, 240);
+}
+
+.table_exp_data tr:hover {
+    background: beige;
+    cursor: text;
+}
+
+.table-sortable th {
+    cursor: pointer;
+}
+
+.table-sortable .th-sort-asc::after {
+    content: "\25b4";
+}
+
+.table-sortable .th-sort-desc::after {
+    content: "\25be";
+}
+
+.table-sortable .th-sort-asc::after,
+.table-sortable .th-sort-desc::after {
+    margin-left: 5px;
+}
+
+.table-sortable .th-sort-asc,
+.table-sortable .th-sort-desc {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.plot-container {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.plot {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+.charts_section {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1;
+    grid-template-rows: 2;
+    background-color: white;
+    grid-gap: 10px;
+    display: flex;
+    align-items: stretch;
+    width: calc(100% - 20px);
+    height: 550px;
+    overflow-x: hidden;
+    border-radius: 10px;
+    border: 1px solid rgb(186, 148, 222);
+}
+
+.charts_section>div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 1px solid white;
+    padding: 0px;
+    overflow-y: auto;
+}
+
+.charts_section>div:first-child {
+    grid-row: 1;
+    justify-content: center;
+
+}
+
+.charts_section>div:last-child {
+    grid-row: 2;
+}
+
+.charts_metrics {
+    width: 700px;
+    margin-left: 5px;
+    height: auto;
+}
+.charts_metrics_bank {
+    width: 1500px;
+    margin-left: 5px;
+    height: 500px;
+}
+
+
+/* Active Tab Name */
+#tab1:checked~.tabs-container #label1,
+#tab2:checked~.tabs-container #label2,
+#tab3:checked~.tabs-container #label3,
+#tab4:checked~.tabs-container #label4,
+#tab5:checked~.tabs-container #label5,
+#tab6:checked~.tabs-container #label6,
+#tab7:checked~.tabs-container #label7 {
+    background: #ffd9b0;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transition: .4s ease;
+}
+
+/* Slide animation for tab contents */
+@keyframes slide {
+    from {
+        bottom: -100%;
+        opacity: 0;
+    }
+
+    to {
+        top: 0;
+        opacity: 1;
+    }
+
+}

@@ -1,0 +1,8 @@
+**ipynbs/.ipynb_checkpoints/
+
+**/__pycache__/
+
+#Ignoring the files of respective usecase in artifacts folder
+
+/artifacts/*
+!/artifacts/.gitkeep

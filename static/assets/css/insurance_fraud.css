@@ -1,0 +1,138 @@
+.container {
+    position: relative;
+    width: 50%
+}
+
+.image {
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: .5s ease;
+    backface-visibility: hidden;
+}
+
+.middle {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.container:hover .image {
+    opacity: 0.3;
+}
+
+.container:hover .middle {
+    opacity: 1;
+}
+
+.text {
+    background-color: #f6d37b;
+    color: rgb(77, 77, 77);
+    font-size: 16px;
+    padding: 4px 8px;
+}
+
+.tableFixHeader {
+    overflow-y: auto;
+    height: 350px;
+    position: relative;
+}
+
+.tableFixHeader th {
+    position: sticky;
+    top: 0;
+}
+
+.hide {
+    display: none;
+}
+
+.myDIV:hover+.hide {
+    display: block;
+    color: red;
+}
+
+#customers {
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#customers td,
+#customers th {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 3px;
+    text-align: center;
+}
+
+#customers tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#customers tr:hover {
+    background-color: rgb(218, 245, 136);
+}
+
+#customers th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    font-size: 16.0pt;
+    text-align: left;
+    background-color: #044caa;
+    color: white;
+    text-align: center;
+}
+
+.fieldset-style {
+    background-color: #c9af98;
+    border-radius: 10px;
+    padding: 2px;
+    width: 100%;
+}
+
+.fieldset-content {
+    display: inline-block;
+    color: #2c3549;
+    font-size: 14px;
+    width: 98%;
+}
+
+select {
+    color: #3a4660;
+    border-radius: 5px;
+    border: 0px;
+    font-size: 14px;
+    background-color: #faf3f3;
+}
+
+input[type="button"],
+input[type="reset"] {
+    font-weight: bold;
+    font-size: 16px;
+    color: #faf3f3;
+    border-radius: 15px;
+    border-width: 5px;
+    border-color: #faf3f3;
+    background-color: #3a4660;
+    width: 150px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    color: #3a4660;
+    height: 85%;
+    border-radius: 5px;
+    border: 0px;
+    background-color: #faf3f3;
+    font-size: 14px;
+    text-align: center;
+}
